@@ -162,8 +162,13 @@
         "description": "25cl"
       },
       {
-        "nom": "Desperados",
+        "nom": "Corona",
         "prix": 6,
+        "description": "33cl"
+      },
+      {
+        "nom": "Licorne Black",
+        "prix": 5,
         "description": "33cl"
       },
       {
